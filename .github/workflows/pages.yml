@@ -24,6 +24,8 @@ jobs:
         run: npm install --prefix client
       - name: Build static frontend preview
         run: npm --prefix client run build
+        env:
+          GITHUB_PAGES: true
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
