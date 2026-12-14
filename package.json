@@ -1,0 +1,13 @@
+{
+  "name": "daol-formdi-ide",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "npm --prefix client run dev",
+    "install:client": "npm --prefix client install"
+  },
+  "dependencies": { "cors": "^2.8.5", "express": "^4.21.2" },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}
